@@ -101,6 +101,9 @@ const POS_OVERRIDE = {
   "10|Jacob": "Extremo Direito",
   "10|Dentes": "Lateral Esquerdo",
   "10|Fonseca": "Defesa Central",
+  "11|Branco": "Medio Defensivo",
+  "11|Jacob": "Extremo Direito",
+  "11|Cascais": "Medio",
 };
 
 /* ---------- Jogadores que mudaram de posição durante o jogo ----------
@@ -110,6 +113,7 @@ const POS_OVERRIDE = {
 const POS_DIVIDIDA = {
   "9|Dentes": [["Lateral Esquerdo", 40, 0], ["Medio", 40, 3]],
   "9|Afonso": [["Medio", 40, 0], ["Medio Defensivo", 40, 3]],
+  "11|Fonseca": [["Lateral Direito", 40, 2], ["Avançado", 40, 2]],
 };
 
 /* ---------- Posição habitual por jogador (vale para todos os jogos) ----------
@@ -133,6 +137,7 @@ const SEM_GOLO_SOFRIDO = {
 const GOLOS_SOFRIDOS_JOGADOR = {
   9: { Branco: 0, Paulinho: 0, Stijn: 2, Rodrigo: 2, "Simão": 2, Leo: 2 },
   10: { Sergio: 0, "Miguel Cruz": 2, "Ze Miguel": 2, Paulinho: 2, "Miguel Lima": 2, Fonseca: 1, Jacob: 2, Dentes: 2, Afonso: 2, Cascais: 2 },
+  11: { "Nuno G": 2, Luis: 2 },
 };
 
 /* ---------- Posição textual -> papel curto ---------- */
