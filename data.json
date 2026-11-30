@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-11-30T22:00:56.483Z",
+    "atualizado": "2026-11-30T23:08:15.518Z",
     "versao": 25
   },
   "listas": {
@@ -12979,21 +12979,24 @@
       "data": "9 / 10 Janeiro",
       "hora": "12:40",
       "adversario": "AQA",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=KsYeAgaCIf0"
     },
     {
       "numero": 16,
       "data": "16 / 17 Janeiro",
       "hora": "13:50",
       "adversario": "VDR",
-      "casa": false
+      "casa": false,
+      "video": "https://www.youtube.com/watch?v=y8T8Kbolb4c"
     },
     {
       "numero": 17,
       "data": "23 / 24 Janeiro",
       "hora": "12:40",
       "adversario": "Vips",
-      "casa": false
+      "casa": false,
+      "video": "https://www.youtube.com/watch?v=ts8czh833Nc"
     },
     {
       "numero": 18,
