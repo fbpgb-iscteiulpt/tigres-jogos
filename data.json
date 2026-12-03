@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-02T12:54:34.895Z",
+    "atualizado": "2026-12-03T12:18:26.836Z",
     "versao": 25
   },
   "listas": {
@@ -13003,7 +13003,8 @@
       "data": "6 / 7 Fevereiro",
       "hora": "10:30",
       "adversario": "CDUL",
-      "casa": false
+      "casa": false,
+      "video": "https://www.youtube.com/watch?v=kSQcbWubfqQ"
     },
     {
       "numero": 19,
