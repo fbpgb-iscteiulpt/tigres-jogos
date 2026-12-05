@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-05T02:46:53.233Z",
+    "atualizado": "2026-12-05T18:38:29.213Z",
     "versao": 25
   },
   "listas": {
@@ -12958,7 +12958,8 @@
       "data": "5 / 6 Dezembro",
       "hora": "17:10",
       "adversario": "Cosmos",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=KZvGoxwy748"
     },
     {
       "numero": 13,
