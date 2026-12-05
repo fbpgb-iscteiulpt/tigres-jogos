@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-05T18:38:29.213Z",
+    "atualizado": "2026-12-05T19:56:56.653Z",
     "versao": 25
   },
   "listas": {
@@ -12862,6 +12862,24 @@
       "hora": "13:50",
       "casa": false,
       "video": "https://www.youtube.com/watch?v=T8wE-UkVnL8"
+    },
+    {
+      "numero": 12,
+      "equipa": "Tigres",
+      "adversario": "Cosmos",
+      "semEstatisticas": true,
+      "matchStats": {
+        "Resultado": {
+          "tigres": 0,
+          "adversario": 6
+        }
+      },
+      "players": [],
+      "eventos": [],
+      "data": "5 / 6 Dezembro",
+      "hora": "17:10",
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=KZvGoxwy748"
     }
   ],
   "calendario": [
@@ -13124,29 +13142,41 @@
     {
       "pos": 1,
       "equipa": "Leões",
-      "pts": 30,
-      "j": 11,
-      "v": 10,
+      "pts": 33,
+      "j": 12,
+      "v": 11,
       "e": 0,
       "dd": 1,
-      "gm": 33,
-      "gs": 5,
-      "td": 42
+      "gm": 38,
+      "gs": 6,
+      "td": 43
     },
     {
       "pos": 2,
-      "equipa": "Madeira",
-      "pts": 23,
-      "j": 11,
-      "v": 7,
-      "e": 2,
-      "dd": 2,
-      "gm": 32,
-      "gs": 12,
-      "td": 16
+      "equipa": "Cosmos",
+      "pts": 25,
+      "j": 12,
+      "v": 8,
+      "e": 1,
+      "dd": 3,
+      "gm": 38,
+      "gs": 15,
+      "td": 57
     },
     {
       "pos": 3,
+      "equipa": "Madeira",
+      "pts": 24,
+      "j": 12,
+      "v": 7,
+      "e": 3,
+      "dd": 2,
+      "gm": 35,
+      "gs": 15,
+      "td": 17
+    },
+    {
+      "pos": 4,
       "equipa": "AQA",
       "pts": 23,
       "j": 11,
@@ -13158,31 +13188,31 @@
       "td": 42
     },
     {
-      "pos": 4,
-      "equipa": "Cosmos",
-      "pts": 22,
-      "j": 11,
-      "v": 7,
-      "e": 1,
-      "dd": 3,
-      "gm": 32,
-      "gs": 15,
-      "td": 55
-    },
-    {
       "pos": 5,
       "equipa": "CDUL",
       "pts": 21,
-      "j": 11,
+      "j": 12,
       "v": 6,
       "e": 3,
-      "dd": 2,
-      "gm": 24,
-      "gs": 13,
-      "td": 25
+      "dd": 3,
+      "gm": 25,
+      "gs": 19,
+      "td": 27
     },
     {
       "pos": 6,
+      "equipa": "Madeirinha",
+      "pts": 19,
+      "j": 11,
+      "v": 6,
+      "e": 1,
+      "dd": 4,
+      "gm": 19,
+      "gs": 16,
+      "td": 28
+    },
+    {
+      "pos": 7,
       "equipa": "Incríveis",
       "pts": 18,
       "j": 11,
@@ -13194,7 +13224,7 @@
       "td": 32
     },
     {
-      "pos": 7,
+      "pos": 8,
       "equipa": "Pé Leve",
       "pts": 18,
       "j": 11,
@@ -13204,18 +13234,6 @@
       "gm": 17,
       "gs": 18,
       "td": 35
-    },
-    {
-      "pos": 8,
-      "equipa": "Madeirinha",
-      "pts": 16,
-      "j": 10,
-      "v": 5,
-      "e": 1,
-      "dd": 4,
-      "gm": 17,
-      "gs": 15,
-      "td": 26
     },
     {
       "pos": 9,
@@ -13231,6 +13249,18 @@
     },
     {
       "pos": 10,
+      "equipa": "Canarinhos",
+      "pts": 15,
+      "j": 11,
+      "v": 5,
+      "e": 0,
+      "dd": 6,
+      "gm": 22,
+      "gs": 24,
+      "td": 31
+    },
+    {
+      "pos": 11,
       "equipa": "Vips",
       "pts": 14,
       "j": 11,
@@ -13242,28 +13272,16 @@
       "td": 27
     },
     {
-      "pos": 11,
-      "equipa": "Laranjada",
-      "pts": 13,
-      "j": 11,
-      "v": 4,
-      "e": 1,
-      "dd": 6,
-      "gm": 19,
-      "gs": 30,
-      "td": 31
-    },
-    {
       "pos": 12,
-      "equipa": "Canarinhos",
-      "pts": 12,
-      "j": 10,
+      "equipa": "Laranjada",
+      "pts": 14,
+      "j": 12,
       "v": 4,
-      "e": 0,
+      "e": 2,
       "dd": 6,
-      "gm": 16,
-      "gs": 23,
-      "td": 28
+      "gm": 22,
+      "gs": 33,
+      "td": 34
     },
     {
       "pos": 13,
@@ -13281,25 +13299,25 @@
       "pos": 14,
       "equipa": "Milionários",
       "pts": 11,
-      "j": 11,
+      "j": 12,
       "v": 3,
       "e": 2,
-      "dd": 6,
-      "gm": 19,
-      "gs": 21,
-      "td": 38
+      "dd": 7,
+      "gm": 20,
+      "gs": 26,
+      "td": 40
     },
     {
       "pos": 15,
       "equipa": "Tigres",
       "pts": 10,
-      "j": 11,
+      "j": 12,
       "v": 3,
       "e": 1,
-      "dd": 7,
+      "dd": 8,
       "gm": 10,
-      "gs": 27,
-      "td": 33
+      "gs": 33,
+      "td": 35
     },
     {
       "pos": 16,
@@ -13311,19 +13329,19 @@
       "dd": 6,
       "gm": 13,
       "gs": 34,
-      "td": 24
+      "td": 26
     },
     {
       "pos": 17,
       "equipa": "Purrianos",
       "pts": 7,
-      "j": 10,
+      "j": 11,
       "v": 2,
       "e": 1,
-      "dd": 7,
-      "gm": 12,
-      "gs": 33,
-      "td": 32
+      "dd": 8,
+      "gm": 13,
+      "gs": 35,
+      "td": 34
     },
     {
       "pos": 18,
