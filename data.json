@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-08T17:45:58.551Z",
+    "atualizado": "2026-12-10T00:37:10.679Z",
     "versao": 25
   },
   "listas": {
@@ -13030,7 +13030,8 @@
       "data": "13 / 14 Fevereiro",
       "hora": "11:00",
       "adversario": "Laranjada",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=h523UVB8cWI"
     },
     {
       "numero": 20,
