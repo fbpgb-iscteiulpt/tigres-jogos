@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-12T13:54:14.378Z",
+    "atualizado": "2026-12-13T01:49:34.942Z",
     "versao": 25
   },
   "listas": {
@@ -12896,7 +12896,8 @@
       "eventos": [],
       "data": "12 / 13 Dezembro",
       "hora": "12:10",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=OjVNumLM0Wo"
     }
   ],
   "calendario": [
@@ -13001,7 +13002,8 @@
       "data": "12 / 13 Dezembro",
       "hora": "12:10",
       "adversario": "Pé Leve",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=OjVNumLM0Wo"
     },
     {
       "numero": 14,
