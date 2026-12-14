@@ -26,30 +26,55 @@ const videos = [...rss.matchAll(/<entry>[\s\S]*?<\/entry>/g)].map((m) => ({
 }));
 if (!videos.length) throw new Error("Feed RSS sem vídeos — formato mudou?");
 
-// 2) Páginas /streams e /videos do canal (as ~30 mais recentes de cada). Necessário porque a CIF
-//    publica uma jornada inteira (9 jogos) de uma vez e o RSS só guarda os últimos 15.
+// 2) Páginas /streams e /videos do canal. Necessário porque a CIF publica uma jornada inteira
+//    (9 jogos) de uma vez e o RSS só guarda os últimos 15.
 //    Formato atual do YouTube: "lockupViewModel" (contentId + metadata.title.content);
 //    formato antigo: objetos com videoId + title.runs / title.simpleText.
+//    A página mostra só ~30 vídeos de cada vez, ordenados pela data agendada: como a CIF agenda as
+//    transmissões com semanas de antecedência, os jogos mais próximos (e os já jogados) ficam nas páginas
+//    seguintes. Por isso pedimos as páginas seguintes ("continuation") até MAX_PAGINAS.
+const MAX_PAGINAS = 15;
+// Só conta o token de "carregar mais" da grelha de vídeos (há outros tokens na página, ex. do painel "Acerca").
+const walk = (o, out, naGrelha = false) => {
+  if (!o || typeof o !== "object") return;
+  if (o.richGridRenderer || o.appendContinuationItemsAction || o.reloadContinuationItemsCommand) naGrelha = true;
+  const lv = o.lockupViewModel;
+  if (lv && typeof lv.contentId === "string") {
+    const t = lv.metadata?.lockupMetadataViewModel?.title?.content;
+    if (t) out.videos.push({ id: lv.contentId, titulo: t, data: "" });
+  } else if (typeof o.videoId === "string" && o.title) {
+    const t = o.title.runs?.[0]?.text || o.title.simpleText;
+    if (t) out.videos.push({ id: o.videoId, titulo: t, data: "" });
+  }
+  const tk = o.continuationItemRenderer?.continuationEndpoint?.continuationCommand?.token;
+  if (naGrelha && typeof tk === "string") out.token = tk;
+  for (const k in o) walk(o[k], out, naGrelha);
+};
 for (const tab of ["streams", "videos"]) {
   try {
     const html = await (await fetch(`${CHANNEL_URL}/${tab}`, { headers: HEADERS })).text();
     const m = html.match(/var ytInitialData = (\{[\s\S]*?\});<\/script>/);
     if (!m) { console.log(`Aviso: página /${tab} sem dados (formato mudou?).`); continue; }
-    let n = 0;
-    const walk = (o) => {
-      if (!o || typeof o !== "object") return;
-      const lv = o.lockupViewModel;
-      if (lv && typeof lv.contentId === "string") {
-        const t = lv.metadata?.lockupMetadataViewModel?.title?.content;
-        if (t) { videos.push({ id: lv.contentId, titulo: t, data: "" }); n++; }
-      } else if (typeof o.videoId === "string" && o.title) {
-        const t = o.title.runs?.[0]?.text || o.title.simpleText;
-        if (t) { videos.push({ id: o.videoId, titulo: t, data: "" }); n++; }
-      }
-      for (const k in o) walk(o[k]);
-    };
-    walk(JSON.parse(m[1]));
-    if (!n) console.log(`Aviso: página /${tab} lida mas sem vídeos reconhecidos (formato mudou?).`);
+    const apiKey = (html.match(/"INNERTUBE_API_KEY":"([^"]+)"/) || [])[1];
+    const clientVersion = (html.match(/"INNERTUBE_CLIENT_VERSION":"([^"]+)"/) || [])[1];
+    let out = { videos: [], token: null };
+    walk(JSON.parse(m[1]), out);
+    let total = out.videos.length, paginas = 1;
+    videos.push(...out.videos);
+    while (out.token && apiKey && clientVersion && paginas < MAX_PAGINAS) {
+      const r = await fetch(`https://www.youtube.com/youtubei/v1/browse?key=${apiKey}`, {
+        method: "POST",
+        headers: { ...HEADERS, "Content-Type": "application/json" },
+        body: JSON.stringify({ context: { client: { clientName: "WEB", clientVersion, hl: "pt", gl: "PT" } }, continuation: out.token }),
+      });
+      if (!r.ok) { console.log(`Aviso: página ${paginas + 1} de /${tab} respondeu ${r.status}.`); break; }
+      out = { videos: [], token: null };
+      walk(await r.json(), out);
+      if (!out.videos.length) break;
+      videos.push(...out.videos); total += out.videos.length; paginas++;
+    }
+    if (!total) console.log(`Aviso: página /${tab} lida mas sem vídeos reconhecidos (formato mudou?).`);
+    else console.log(`/${tab}: ${total} vídeos lidos em ${paginas} página(s).`);
   } catch (e) {
     console.log(`Aviso: página /${tab} não lida (${e.message}). Continua só com o RSS.`);
   }

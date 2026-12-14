@@ -1,8 +1,8 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-14T14:35:10.680Z",
-    "versao": 27
+    "atualizado": "2026-12-14T14:47:16.069Z",
+    "versao": 28
   },
   "listas": {
     "jogadores": [
@@ -13947,7 +13947,8 @@
       ],
       "data": "5 / 6 Dezembro",
       "hora": "17:10",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=KZvGoxwy748"
     },
     {
       "numero": 13,
@@ -15050,7 +15051,8 @@
       "data": "5 / 6 Dezembro",
       "hora": "17:10",
       "adversario": "Cosmos",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=KZvGoxwy748"
     },
     {
       "numero": 13,
@@ -15065,21 +15067,24 @@
       "data": "19 / 20 Dezembro",
       "hora": "12:10",
       "adversario": "Leões",
-      "casa": false
+      "casa": false,
+      "video": "https://www.youtube.com/watch?v=qqqR-HaFi14"
     },
     {
       "numero": 15,
       "data": "9 / 10 Janeiro",
       "hora": "12:40",
       "adversario": "AQA",
-      "casa": true
+      "casa": true,
+      "video": "https://www.youtube.com/watch?v=KsYeAgaCIf0"
     },
     {
       "numero": 16,
       "data": "16 / 17 Janeiro",
       "hora": "13:50",
       "adversario": "VDR",
-      "casa": false
+      "casa": false,
+      "video": "https://www.youtube.com/watch?v=y8T8Kbolb4c"
     },
     {
       "numero": 17,
@@ -15468,6 +15473,21 @@
     {
       "jogador": "Ze Miguel",
       "lesao": "",
+      "ate": null
+    },
+    {
+      "jogador": "Dentes",
+      "lesao": "Estiramento dos ligamentos laterais do joelho",
+      "ate": "2027-02-14"
+    },
+    {
+      "jogador": "Nuno G",
+      "lesao": "Rotura do músculo anterior da coxa",
+      "ate": "2027-02-14"
+    },
+    {
+      "jogador": "Sergio",
+      "lesao": "Cabeça",
       "ate": null
     }
   ],
