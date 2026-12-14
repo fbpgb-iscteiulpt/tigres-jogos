@@ -1,8 +1,8 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-13T20:59:11.559Z",
-    "versao": 25
+    "atualizado": "2026-12-14T12:15:38.845Z",
+    "versao": 26
   },
   "listas": {
     "jogadores": [
@@ -12867,19 +12867,1087 @@
       "numero": 12,
       "equipa": "Tigres",
       "adversario": "Cosmos",
-      "semEstatisticas": true,
+      "nrJogadores": 12,
+      "tatica": "5-4-1",
       "matchStats": {
         "Resultado": {
           "tigres": 0,
           "adversario": 6
+        },
+        "Remates": {
+          "tigres": 5,
+          "adversario": 21
+        },
+        "Remates à baliza": {
+          "tigres": 2,
+          "adversario": 15
+        },
+        "Cantos": {
+          "tigres": 4,
+          "adversario": 9
+        },
+        "Faltas": {
+          "tigres": 5,
+          "adversario": 12
+        },
+        "Fora de jogo": {
+          "tigres": 0,
+          "adversario": 5
+        },
+        "Posse de bola": {
+          "tigres": 0.42,
+          "adversario": 0.58
+        },
+        "Cruzamentos": {
+          "tigres": 3,
+          "adversario": null
+        },
+        "Cartões Vermelhos": {
+          "tigres": 0,
+          "adversario": 0
         }
       },
-      "players": [],
-      "eventos": [],
+      "players": [
+        {
+          "nome": "Nuno T",
+          "titular": true,
+          "minutos": 80,
+          "remates": 0,
+          "desarmes": 0,
+          "defesas": 9,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 1,
+          "perdasBola": 0,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Leo",
+          "titular": true,
+          "minutos": 80,
+          "remates": 0,
+          "desarmes": 2,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 1,
+          "passesErrados": 3,
+          "perdasBola": 4,
+          "driblesBemSucedidos": 2,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 1,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Francisco",
+          "titular": true,
+          "minutos": 80,
+          "remates": 2,
+          "desarmes": 10,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 5,
+          "perdasBola": 2,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Branco",
+          "titular": true,
+          "minutos": 80,
+          "remates": 0,
+          "desarmes": 14,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 1,
+          "faltas": 1,
+          "passesErrados": 7,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 1,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 1,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Stijn",
+          "titular": true,
+          "minutos": 67,
+          "remates": 0,
+          "desarmes": 9,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 1,
+          "perdasBola": 0,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Cascais",
+          "titular": true,
+          "minutos": 80,
+          "remates": 0,
+          "desarmes": 4,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 3,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Miguel Cruz",
+          "titular": true,
+          "minutos": 80,
+          "remates": 0,
+          "desarmes": 4,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 2,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Paulinho",
+          "titular": true,
+          "minutos": 80,
+          "remates": 2,
+          "desarmes": 2,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 1,
+          "passesErrados": 4,
+          "perdasBola": 0,
+          "driblesBemSucedidos": 1,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Simão",
+          "titular": true,
+          "minutos": 80,
+          "remates": 0,
+          "desarmes": 4,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 4,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Nuno G",
+          "titular": true,
+          "minutos": 40,
+          "remates": 1,
+          "desarmes": 0,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 1,
+          "passesErrados": 1,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Miguel Lima",
+          "titular": true,
+          "minutos": 53,
+          "remates": 0,
+          "desarmes": 6,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 1,
+          "passesErrados": 3,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 1,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 1
+        },
+        {
+          "nome": "Jacob",
+          "titular": false,
+          "minutos": 13,
+          "remates": 0,
+          "desarmes": 0,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 0,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Rodrigo",
+          "titular": false,
+          "minutos": 40,
+          "remates": 0,
+          "desarmes": 0,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 1,
+          "perdasBola": 2,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        },
+        {
+          "nome": "Fonseca",
+          "titular": false,
+          "minutos": 27,
+          "remates": 0,
+          "desarmes": 0,
+          "defesas": 0,
+          "golos": 0,
+          "assistencias": 0,
+          "passeFinalizacao": 0,
+          "faltas": 0,
+          "passesErrados": 3,
+          "perdasBola": 1,
+          "driblesBemSucedidos": 0,
+          "driblesFalhados": 0,
+          "cruzamentosBemSucedidos": 0,
+          "cruzamentosFalhados": 0
+        }
+      ],
+      "eventos": [
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Falta",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Nuno G"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido à baliza fora de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Fora de jogo defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Cruzamento bem sucedido",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Canto ofensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Falta",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Falta",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Falta",
+          "jogador": "Nuno G"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Cruzamento falhado",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Fora de jogo defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Falta",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Remate sofrido dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Golo sofrido de bola parada",
+          "jogador": null,
+          "minuto": 29
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Remate sofrido à baliza fora de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Remate à baliza fora de area",
+          "jogador": "Nuno G"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Remate sofrido dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido fora de area",
+          "jogador": null
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Remate sofrido dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Golo sofrido de bola parada",
+          "jogador": null,
+          "minuto": 36
+        },
+        {
+          "acao": "Canto ofensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Nuno G"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Drible bem sucedido",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Drible bem sucedido",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Rodrigo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Drible bem sucedido",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Rodrigo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Golo sofrido de bola parada",
+          "jogador": null,
+          "minuto": 45
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Golo sofrido normal",
+          "jogador": null,
+          "minuto": 46
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Remate sofrido dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Canto ofensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Cruzamento bem sucedido",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Passe para finalização",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Remate fora de dentro de area",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Miguel Lima"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Fonseca"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Remate sofrido dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Fora de jogo defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Stijn"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Fonseca"
+        },
+        {
+          "acao": "Remate para fora fora de area",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Canto ofensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate à baliza de dentro de area",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Fora de jogo defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Miguel Cruz"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Rodrigo"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Fonseca"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Cascais"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Golo sofrido normal",
+          "jogador": null,
+          "minuto": 67
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Jacob"
+        },
+        {
+          "acao": "Fora de jogo defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Remate fora de dentro de area",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Remate sofrido à baliza dentro de area",
+          "jogador": null
+        },
+        {
+          "acao": "Golo sofrido normal",
+          "jogador": null,
+          "minuto": 70
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Fonseca"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Drible bem sucedido",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Drible bem sucedido",
+          "jogador": "Leo"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Falta sofrida",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Simão"
+        },
+        {
+          "acao": "Perda de bola",
+          "jogador": "Francisco"
+        },
+        {
+          "acao": "Desarme",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Canto defensivo",
+          "jogador": null
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Paulinho"
+        },
+        {
+          "acao": "Passe errado",
+          "jogador": "Branco"
+        },
+        {
+          "acao": "Remate sofrido à baliza fora de area",
+          "jogador": null
+        },
+        {
+          "acao": "Defesa",
+          "jogador": "Nuno T"
+        }
+      ],
       "data": "5 / 6 Dezembro",
       "hora": "17:10",
-      "casa": true,
-      "video": "https://www.youtube.com/watch?v=KZvGoxwy748"
+      "casa": true
     },
     {
       "numero": 13,
@@ -12896,8 +13964,7 @@
       "eventos": [],
       "data": "12 / 13 Dezembro",
       "hora": "12:10",
-      "casa": true,
-      "video": "https://www.youtube.com/watch?v=OjVNumLM0Wo"
+      "casa": true
     }
   ],
   "calendario": [
@@ -12994,16 +14061,14 @@
       "data": "5 / 6 Dezembro",
       "hora": "17:10",
       "adversario": "Cosmos",
-      "casa": true,
-      "video": "https://www.youtube.com/watch?v=KZvGoxwy748"
+      "casa": true
     },
     {
       "numero": 13,
       "data": "12 / 13 Dezembro",
       "hora": "12:10",
       "adversario": "Pé Leve",
-      "casa": true,
-      "video": "https://www.youtube.com/watch?v=OjVNumLM0Wo"
+      "casa": true
     },
     {
       "numero": 14,
@@ -13017,40 +14082,35 @@
       "data": "9 / 10 Janeiro",
       "hora": "12:40",
       "adversario": "AQA",
-      "casa": true,
-      "video": "https://www.youtube.com/watch?v=KsYeAgaCIf0"
+      "casa": true
     },
     {
       "numero": 16,
       "data": "16 / 17 Janeiro",
       "hora": "13:50",
       "adversario": "VDR",
-      "casa": false,
-      "video": "https://www.youtube.com/watch?v=y8T8Kbolb4c"
+      "casa": false
     },
     {
       "numero": 17,
       "data": "23 / 24 Janeiro",
       "hora": "12:40",
       "adversario": "Vips",
-      "casa": false,
-      "video": "https://www.youtube.com/watch?v=ts8czh833Nc"
+      "casa": false
     },
     {
       "numero": 18,
       "data": "6 / 7 Fevereiro",
       "hora": "10:30",
       "adversario": "CDUL",
-      "casa": false,
-      "video": "https://www.youtube.com/watch?v=kSQcbWubfqQ"
+      "casa": false
     },
     {
       "numero": 19,
       "data": "13 / 14 Fevereiro",
       "hora": "11:00",
       "adversario": "Laranjada",
-      "casa": true,
-      "video": "https://www.youtube.com/watch?v=h523UVB8cWI"
+      "casa": true
     },
     {
       "numero": 20,

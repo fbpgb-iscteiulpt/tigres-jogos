@@ -23,7 +23,7 @@ const RATING_CONFIG = {
 
   // Positivos por posição (aplicados às estatísticas relevantes)
   porPosicao: {
-    GR: { defesas: 1.2, desarmes: 0.30, cruzamentos: 0.10 },
+    GR: { defesas: 0.8, desarmes: 0.30, cruzamentos: 0.10 },
     DC: { desarmes: 0.26, cruzamentos: 0.10 },
     LD: { desarmes: 0.28, cruzamentos: 0.30 },
     MD: { desarmes: 0.30, cruzamentos: 0.15 },
@@ -51,6 +51,8 @@ const RATING_CONFIG = {
   golosSofridos: { GR: 0.7, DC: 0.6, LD: 0.5, MD: 0.3, MC: 0.3, EX: 0.2, PL: 0 },
   // Cada golo sofrido a mais tira menos que o anterior: 1.º golo × 1, 2.º × 0,75, 3.º × 0,56, ...
   golosSofridosDecai: 0.75,
+  // Cada defesa a mais vale menos que a anterior: 1.ª × 1, 2.ª × 0,75, 3.ª × 0,56, ...
+  defesasDecai: 0.75,
 
   // Penálti cometido
   penalti: 1.0,
@@ -104,6 +106,9 @@ const POS_OVERRIDE = {
   "11|Branco": "Medio Defensivo",
   "11|Jacob": "Extremo Direito",
   "11|Cascais": "Medio",
+  "12|Branco": "Defesa Central",
+  "12|Miguel Lima": "Lateral Esquerdo",
+  "12|Simão": "Lateral Direito",
 };
 
 /* ---------- Jogadores que mudaram de posição durante o jogo ----------
@@ -138,6 +143,7 @@ const GOLOS_SOFRIDOS_JOGADOR = {
   9: { Branco: 0, Paulinho: 0, Stijn: 2, Rodrigo: 2, "Simão": 2, Leo: 2 },
   10: { Sergio: 0, "Miguel Cruz": 2, "Ze Miguel": 2, Paulinho: 2, "Miguel Lima": 2, Fonseca: 1, Jacob: 2, Dentes: 2, Afonso: 2, Cascais: 2 },
   11: { "Nuno G": 2, Luis: 2 },
+  12: { Stijn: 5, "Nuno G": 2, "Miguel Lima": 4, Jacob: 1, Rodrigo: 4, Fonseca: 2 },
 };
 
 /* ---------- Posição textual -> papel curto ---------- */
@@ -193,7 +199,7 @@ function rateRaw(p, ctx, C = RATING_CONFIG) {
 
   // Positivos por posição
   const pp = C.porPosicao[r] || {};
-  if (pp.defesas) s += def * pp.defesas;
+  if (pp.defesas) s += pp.defesas * pesoGolos(def, C.defesasDecai);
   if (pp.desarmes) s += des * pp.desarmes;
   if (pp.cruzamentos) s += cru * pp.cruzamentos;
   if (pp.dribleOk) s += db * pp.dribleOk;
