@@ -404,7 +404,8 @@ function viewEpoca(app) {
   app.append(infoTip(`Total = soma na época. Por 80 min = total ÷ minutos jogados na época × 80. Só entram jogadores com pelo menos ${P80_MIN_EPOCA} minutos na época.`));
 }
 
-/* Tendência da forma recente: pontos por jogo dos últimos 3 vs os 3 anteriores (ou vs a época, se houver menos de 6 jogos) */
+/* Tendência da forma recente: pontos por jogo dos últimos 3 vs os 3 anteriores (ou vs a época, se houver menos de 6 jogos).
+   Sem mudança mas a fazer menos de 1 ponto por jogo (quase sempre a perder) conta como tendência negativa, não estável. */
 function formTrend(results) {
   const pts = (r) => (r.res === "w" ? 3 : r.res === "d" ? 1 : 0);
   const jogados = results.filter((r) => r.res !== "?").sort((a, b) => a.numero - b.numero);
@@ -414,7 +415,7 @@ function formTrend(results) {
   const ppgU = ult.reduce((s, r) => s + pts(r), 0) / ult.length;
   const ppgA = ant.reduce((s, r) => s + pts(r), 0) / ant.length;
   const dif = ppgU - ppgA;
-  const dir = dif > 0.34 ? "up" : dif < -0.34 ? "down" : "flat";
+  const dir = dif > 0.34 ? "up" : (dif < -0.34 || ppgU < 1) ? "down" : "flat";
   return { dir, n, ptsU: ult.reduce((s, r) => s + pts(r), 0), ptsA: ant.reduce((s, r) => s + pts(r), 0), nA: ant.length };
 }
 

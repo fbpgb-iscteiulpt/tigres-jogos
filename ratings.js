@@ -109,6 +109,9 @@ const POS_OVERRIDE = {
   "12|Branco": "Defesa Central",
   "12|Miguel Lima": "Lateral Esquerdo",
   "12|Simão": "Lateral Direito",
+  "13|Branco": "Medio Defensivo",
+  "13|Dentes": "Lateral Esquerdo",
+  "13|Simão": "Lateral Direito",
 };
 
 /* ---------- Jogadores que mudaram de posição durante o jogo ----------
@@ -144,6 +147,7 @@ const GOLOS_SOFRIDOS_JOGADOR = {
   10: { Sergio: 0, "Miguel Cruz": 2, "Ze Miguel": 2, Paulinho: 2, "Miguel Lima": 2, Fonseca: 1, Jacob: 2, Dentes: 2, Afonso: 2, Cascais: 2 },
   11: { "Nuno G": 2, Luis: 2 },
   12: { Stijn: 5, "Nuno G": 2, "Miguel Lima": 4, Jacob: 1, Rodrigo: 4, Fonseca: 2 },
+  13: { Jacob: 0, Luis: 0, "Miguel Lima": 0, Afonso: 0 },
 };
 
 /* ---------- Posição textual -> papel curto ---------- */
