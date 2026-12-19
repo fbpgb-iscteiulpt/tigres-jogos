@@ -1,7 +1,7 @@
 {
   "meta": {
     "clube": "Tigres",
-    "atualizado": "2026-12-19T04:07:37.003Z",
+    "atualizado": "2026-12-19T16:37:05.410Z",
     "versao": 28
   },
   "listas": {
@@ -14955,6 +14955,24 @@
       "hora": "12:10",
       "casa": true,
       "video": "https://www.youtube.com/watch?v=OjVNumLM0Wo"
+    },
+    {
+      "numero": 14,
+      "equipa": "Tigres",
+      "adversario": "Leões",
+      "semEstatisticas": true,
+      "matchStats": {
+        "Resultado": {
+          "tigres": 0,
+          "adversario": 6
+        }
+      },
+      "players": [],
+      "eventos": [],
+      "data": "19 / 20 Dezembro",
+      "hora": "12:10",
+      "casa": false,
+      "video": "https://www.youtube.com/watch?v=qqqR-HaFi14"
     }
   ],
   "calendario": [
@@ -15220,17 +15238,29 @@
     {
       "pos": 1,
       "equipa": "Leões",
-      "pts": 36,
-      "j": 13,
-      "v": 12,
+      "pts": 39,
+      "j": 14,
+      "v": 13,
       "e": 0,
       "dd": 1,
-      "gm": 42,
+      "gm": 48,
       "gs": 7,
       "td": 49
     },
     {
       "pos": 2,
+      "equipa": "AQA",
+      "pts": 29,
+      "j": 14,
+      "v": 9,
+      "e": 2,
+      "dd": 3,
+      "gm": 37,
+      "gs": 24,
+      "td": 45
+    },
+    {
+      "pos": 3,
       "equipa": "Cosmos",
       "pts": 28,
       "j": 13,
@@ -15242,7 +15272,7 @@
       "td": 63
     },
     {
-      "pos": 3,
+      "pos": 4,
       "equipa": "Madeira",
       "pts": 27,
       "j": 13,
@@ -15252,18 +15282,6 @@
       "gm": 40,
       "gs": 16,
       "td": 17
-    },
-    {
-      "pos": 4,
-      "equipa": "AQA",
-      "pts": 26,
-      "j": 13,
-      "v": 8,
-      "e": 2,
-      "dd": 3,
-      "gm": 34,
-      "gs": 24,
-      "td": 45
     },
     {
       "pos": 5,
@@ -15377,24 +15395,24 @@
       "pos": 14,
       "equipa": "Milionários",
       "pts": 11,
-      "j": 13,
+      "j": 14,
       "v": 3,
       "e": 2,
-      "dd": 8,
+      "dd": 9,
       "gm": 20,
-      "gs": 29,
+      "gs": 32,
       "td": 46
     },
     {
       "pos": 15,
       "equipa": "Tigres",
       "pts": 10,
-      "j": 13,
+      "j": 14,
       "v": 3,
       "e": 1,
-      "dd": 9,
+      "dd": 10,
       "gm": 10,
-      "gs": 36,
+      "gs": 42,
       "td": 35
     },
     {
